@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials | Client Stories</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="testimonials-section">
+
+        <div class="section-header">
+            <span class="section-tag">✦ TESTIMONIALS</span>
+            <h1>Real Stories.<br><span>Real Experiences.</span></h1>
+            <p>Discover what people say about their experience with us.</p>
+        </div>
+
+        <div class="testimonial-container">
+
+            <button class="nav-btn prev-btn" id="prevBtn" aria-label="Previous testimonial">
+                &#8592;
+            </button>
+
+            <div class="testimonial-card" id="testimonialCard">
+                <div class="quote-icon">“</div>
+
+                <div class="stars">★★★★★</div>
+
+                <p class="review-text" id="reviewText">
+                    An incredible experience from start to finish.
+                    Everything was smooth, professional and beyond my expectations.
+                </p>
+
+                <div class="customer-info">
+                    <img id="customerImage"
+                    src="https://i.pravatar.cc/100?img=47"
+                    alt="Customer profile">
+
+                    <div>
+                        <h3 id="customerName">Sophia Williams</h3>
+                        <span id="customerRole">Product Designer</span>
+                    </div>
+                </div>
+
+                <span class="verified">✓ Verified Customer</span>
+            </div>
+
+            <button class="nav-btn next-btn" id="nextBtn" aria-label="Next testimonial">
+                &#8594;
+            </button>
+
+        </div>
+
+        <div class="slider-footer">
+            <div class="pagination" id="pagination"></div>
+            <span class="review-count" id="reviewCount">01 / 05</span>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
